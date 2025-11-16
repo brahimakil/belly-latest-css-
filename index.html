@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belly Joy — Candy Reimagined</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 3D Canvas Background -->
+    <canvas id="webgl-canvas"></canvas>
+    
+    <!-- Cursor Follower -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Minimal Nav -->
+    <nav class="minimal-nav">
+        <span class="nav-time" id="currentTime"></span>
+        <span class="nav-brand">BELLY JOY</span>
+        <button class="nav-menu">MENU</button>
+    </nav>
+
+    <!-- Hero Section - Immersive -->
+    <section class="immersive-hero">
+        <div class="hero-background"></div>
+        <div class="hero-layers">
+            <div class="hero-layer layer-1"></div>
+            <div class="hero-layer layer-2"></div>
+            <div class="hero-layer layer-3"></div>
+        </div>
+        <div class="hero-content-wrapper">
+            <div class="hero-text">
+                <div class="hero-label">Experience</div>
+                <h1 class="hero-massive-title">
+                    <span class="word">PURE</span>
+                    <span class="word">CANDY</span>
+                    <span class="word">BLISS</span>
+                </h1>
+                <div class="hero-tagline">Three sizes. Infinite joy.</div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-line"></div>
+                <span>SCROLL</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Text Reveal Section -->
+    <section class="sticky-reveal">
+        <div class="sticky-container">
+            <div class="reveal-text">
+                <h2 class="reveal-title">Crafted for those who seek more than just sweetness</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products - Horizontal Scroll Gallery -->
+    <section class="horizontal-section">
+        <div class="horizontal-scroll-wrapper">
+            <div class="horizontal-content">
+                <div class="intro-panel panel">
+                    <h2 class="panel-title">Our<br/>Collection</h2>
+                    <p class="panel-subtitle">Precision engineered candy experiences</p>
+                </div>
+
+                <!-- Product 1: Small -->
+                <div class="product-panel panel" data-product="small">
+                    <div class="product-visual">
+                        <div class="product-orb small-orb">
+                            <div class="orb-glow"></div>
+                            <div class="orb-core">S</div>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-label">01</span>
+                        <h3 class="product-title">SMALL</h3>
+                        <p class="product-desc">Compact perfection. Every bite calibrated for maximum impact.</p>
+                        <div class="product-specs">
+                            <span class="spec">PORTABLE</span>
+                            <span class="spec">INTENSE</span>
+                            <span class="spec">PRECISE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2: Medium -->
+                <div class="product-panel panel" data-product="medium">
+                    <div class="product-visual">
+                        <div class="product-orb medium-orb">
+                            <div class="orb-glow"></div>
+                            <div class="orb-core">M</div>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-label">02</span>
+                        <h3 class="product-title">MEDIUM</h3>
+                        <p class="product-desc">The equilibrium. Engineered for sustained satisfaction.</p>
+                        <div class="product-specs">
+                            <span class="spec">BALANCED</span>
+                            <span class="spec">SHAREABLE</span>
+                            <span class="spec">REFINED</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3: Large -->
+                <div class="product-panel panel" data-product="large">
+                    <div class="product-visual">
+                        <div class="product-orb large-orb">
+                            <div class="orb-glow"></div>
+                            <div class="orb-core">L</div>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-label">03</span>
+                        <h3 class="product-title">LARGE</h3>
+                        <p class="product-desc">Maximum immersion. For those who demand the extraordinary.</p>
+                        <div class="product-specs">
+                            <span class="spec">IMMERSIVE</span>
+                            <span class="spec">BOLD</span>
+                            <span class="spec">LIMITLESS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="outro-panel panel">
+                    <h2 class="panel-title">Choose<br/>Your<br/>Journey</h2>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Image Section -->
+    <section class="parallax-section">
+        <div class="parallax-image">
+            <div class="parallax-content">
+                <h2 class="parallax-text">SWEETNESS<br/>ELEVATED</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Grid -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number" data-target="100">0</div>
+                <div class="stat-label">Premium Ingredients</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="3">0</div>
+                <div class="stat-label">Perfect Sizes</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="1000">0</div>
+                <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="24">0</div>
+                <div class="stat-label">Hour Freshness</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Magnetic CTA Section -->
+    <section class="magnetic-section">
+        <div class="magnetic-container">
+            <h2 class="magnetic-title">Ready to experience<br/>something extraordinary?</h2>
+            <button class="magnetic-button">
+                <span class="button-text">GET IN TOUCH</span>
+                <span class="button-bg"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="futuristic-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>BELLY JOY</h3>
+                <p>Candy reimagined for the modern palate</p>
+            </div>
+            <div class="footer-info">
+                <p>&copy; 2025 Belly Joy. All rights reserved.</p>
+                <p>Designed for those who taste differently</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Three.js for 3D Background -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- Lenis Smooth Scroll Library -->
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
